@@ -1,0 +1,156 @@
+body{
+margin:0;
+font-family: 'Poppins', sans-serif;
+overflow-x:hidden;
+
+/* bright background */
+
+background: linear-gradient(120deg,#e8f9ff,#ffffff,#e4fff7);
+}
+
+/* hero section */
+
+.hero{
+
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+
+background-image:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+
+background-size:cover;
+background-position:center;
+}
+
+/* intro content */
+
+.intro{
+
+text-align:center;
+max-width:800px;
+color:#063970;
+padding:40px;
+}
+
+h1{
+
+font-size:48px;
+margin-bottom:20px;
+}
+
+/* about */
+
+.about{
+
+font-size:18px;
+line-height:1.7;
+}
+
+/* skills */
+
+.skills{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:30px;
+gap:15px;
+}
+
+.skill{
+
+background:white;
+padding:12px 20px;
+border-radius:30px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+cursor:pointer;
+}
+
+.skill:hover{
+
+transform:scale(1.1);
+background:#e8fbff;
+}
+
+/* contact section */
+
+.contact-section{
+
+margin-top:40px;
+display:flex;
+gap:30px;
+justify-content:center;
+}
+
+.contact-box{
+
+background:#ffffff;
+padding:15px 30px;
+border-radius:40px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+font-weight:500;
+transition:0.3s;
+}
+
+.contact-box:hover{
+
+transform:translateY(-5px);
+background:#e9ffff;
+}
+
+/* stickers */
+
+.sticker{
+
+position:absolute;
+width:60px;
+animation:float 6s infinite ease-in-out;
+}
+
+.star{
+
+top:80px;
+left:80px;
+}
+
+.butterfly{
+
+top:200px;
+right:100px;
+}
+
+.flower{
+
+bottom:100px;
+left:120px;
+}
+
+@keyframes float{
+
+0%{transform:translateY(0)}
+50%{transform:translateY(-20px)}
+100%{transform:translateY(0)}
+
+}
+
+/* sparkles */
+
+.sparkle{
+
+position:fixed;
+width:6px;
+height:6px;
+background:white;
+border-radius:50%;
+pointer-events:none;
+animation:spark 1s linear forwards;
+}
+
+@keyframes spark{
+
+0%{opacity:1;transform:scale(1)}
+100%{opacity:0;transform:scale(4)}
+
+}
